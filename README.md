@@ -6,3 +6,4 @@ Bu öğrenme günlüğünü, bilgisayar mühendisliği eğitimim boyunca öğren
 
 | Tarih | Konu | Not dosyası |
 |---|---|---|
+| 20.12.2026 | C++'ta Dinamik Bellek Yönetimi | [bellek/dinamik-bellek.md](bellek/dinamik-bellek.md) |
